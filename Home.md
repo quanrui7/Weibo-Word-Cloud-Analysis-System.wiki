@@ -40,9 +40,11 @@ Welcome to the Weibo-Word-Cloud-Analysis-System wiki!
 - 统计信息：爬取页数、收集词汇量
 
 ## 截图
-- 图1<img width="602" alt="截屏2025-06-27 02 13 05" src="https://github.com/user-attachments/assets/c19fa3ae-9f73-4249-bc16-9df7c0c8c67b" />
+- 图1
+<img width="602" alt="截屏2025-06-27 02 13 05" src="https://github.com/user-attachments/assets/c19fa3ae-9f73-4249-bc16-9df7c0c8c67b" />
 
-- 图2<img width="680" alt="截屏2025-06-27 17 51 46" src="https://github.com/user-attachments/assets/f9c794b0-e1da-4b3f-916d-c75f311053d3" />
+- 图2
+<img width="680" alt="截屏2025-06-27 17 51 46" src="https://github.com/user-attachments/assets/f9c794b0-e1da-4b3f-916d-c75f311053d3" />
 
 
 
