@@ -40,12 +40,11 @@ Welcome to the Weibo-Word-Cloud-Analysis-System wiki!
 - 统计信息：爬取页数、收集词汇量
 
 ## 截图
-- 图1[](http://202.117.21.68:1234/QRuii/python2025-2213315500/-/wikis/uploads/d0334b1b56cde2a2f43d1d4397416e32/截屏2025-06-27_02.13.05.png)
+- 图1<img width="602" alt="截屏2025-06-27 02 13 05" src="https://github.com/user-attachments/assets/c19fa3ae-9f73-4249-bc16-9df7c0c8c67b" />
 
-- 图2[](http://202.117.21.68:1234/QRuii/python2025-2213315500/-/wikis/uploads/b03c75c9d4c7595144baaf46e5604317/截屏2025-06-27_02.01.05.png)
+- 图2<img width="680" alt="截屏2025-06-27 17 51 46" src="https://github.com/user-attachments/assets/f9c794b0-e1da-4b3f-916d-c75f311053d3" />
 
-## 代码
-- [main.py](uploads/3d70626e08f0cd902a8646f4cd6c1848/main.py)
+
 
 ## requirements.txt
 - requests==2.31.0
