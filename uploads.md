@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+`# -*- coding: utf-8 -*-
 import requests as req
 import parsel
 import re
@@ -186,4 +186,4 @@ if __name__ == '__main__':
         print(f"共收集 {len(word_freq)} 个词汇")
         generate_wordcloud()
     else:
-        print("没有有效数据生成词云")
+        print("没有有效数据生成词云")`
